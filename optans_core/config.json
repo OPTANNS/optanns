@@ -1,0 +1,5 @@
+{
+  "exclusivity_threshold": 70,
+  "min_commitment_score": 75,
+  "min_strategic_score": 75
+}

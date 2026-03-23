@@ -1,0 +1,4377 @@
+[
+  {
+    "timestamp": "2026-03-18T17:15:35.849370",
+    "input": {
+      "supplier_price": 100.0,
+      "freight": 20.0,
+      "customs": 10.0,
+      "insurance": 5.0,
+      "local_transport": 5.0,
+      "selling_price": 200.0,
+      "minimum_price": 150.0,
+      "volume": 300,
+      "minimum_margin": 15.0,
+      "payment_days": 30,
+      "exclusivity_requested": true,
+      "market_demand_score": 75.0,
+      "supply_score": 80.0,
+      "strategic_score": 70.0,
+      "commitment_score": 78.0,
+      "inventory_level": 300,
+      "monthly_sales": 80,
+      "average_age_days": 60,
+      "competitor_price": 180.0,
+      "retail_price": 200.0,
+      "reseller_price": 150.0,
+      "minimum_reseller_price": 140.0,
+      "reseller_share": 45.0,
+      "average_discount": 0.1
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.15
+        },
+        {
+          "action": "REDUCE_STOCK"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "OFFER_LIMITED_EXCLUSIVITY"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T17:23:57.678494",
+    "input": {
+      "supplier_price": 100,
+      "freight": 20,
+      "customs": 10,
+      "insurance": 5,
+      "local_transport": 5,
+      "selling_price": 200,
+      "minimum_price": 150,
+      "volume": 300,
+      "minimum_margin": 15,
+      "payment_days": 30,
+      "exclusivity_requested": true,
+      "market_demand_score": 75,
+      "supply_score": 80,
+      "strategic_score": 70,
+      "commitment_score": 78,
+      "inventory_level": 300,
+      "monthly_sales": 80,
+      "average_age_days": 60,
+      "competitor_price": 180,
+      "retail_price": 200,
+      "reseller_price": 150,
+      "minimum_reseller_price": 140,
+      "reseller_share": 45,
+      "average_discount": 0.1
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.15
+        },
+        {
+          "action": "REDUCE_STOCK"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "OFFER_LIMITED_EXCLUSIVITY"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T17:24:43.054864",
+    "input": {
+      "supplier_price": 100,
+      "freight": 20,
+      "customs": 10,
+      "insurance": 5,
+      "local_transport": 5,
+      "selling_price": 200,
+      "minimum_price": 150,
+      "volume": 300,
+      "minimum_margin": 15,
+      "payment_days": 30,
+      "exclusivity_requested": true,
+      "market_demand_score": 75,
+      "supply_score": 80,
+      "strategic_score": 70,
+      "commitment_score": 78,
+      "inventory_level": 300,
+      "monthly_sales": 80,
+      "average_age_days": 60,
+      "competitor_price": 180,
+      "retail_price": 200,
+      "reseller_price": 150,
+      "minimum_reseller_price": 140,
+      "reseller_share": 45,
+      "average_discount": 0.1
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.15
+        },
+        {
+          "action": "REDUCE_STOCK"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "OFFER_LIMITED_EXCLUSIVITY"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T17:26:58.835126",
+    "input": {
+      "supplier_price": 100,
+      "freight": 20,
+      "customs": 10,
+      "insurance": 5,
+      "local_transport": 5,
+      "selling_price": 200,
+      "minimum_price": 150,
+      "volume": 300,
+      "minimum_margin": 15,
+      "payment_days": 30,
+      "exclusivity_requested": true,
+      "market_demand_score": 75,
+      "supply_score": 80,
+      "strategic_score": 70,
+      "commitment_score": 78,
+      "inventory_level": 300,
+      "monthly_sales": 80,
+      "average_age_days": 60,
+      "competitor_price": 180,
+      "retail_price": 200,
+      "reseller_price": 150,
+      "minimum_reseller_price": 140,
+      "reseller_share": 45,
+      "average_discount": 0.1
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.15
+        },
+        {
+          "action": "REDUCE_STOCK"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "OFFER_LIMITED_EXCLUSIVITY"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T17:27:58.836766",
+    "input": {
+      "supplier_price": 100,
+      "freight": 20,
+      "customs": 10,
+      "insurance": 5,
+      "local_transport": 5,
+      "selling_price": 200,
+      "minimum_price": 150,
+      "volume": 300,
+      "minimum_margin": 15,
+      "payment_days": 30,
+      "exclusivity_requested": true,
+      "market_demand_score": 75,
+      "supply_score": 80,
+      "strategic_score": 70,
+      "commitment_score": 78,
+      "inventory_level": 300,
+      "monthly_sales": 80,
+      "average_age_days": 60,
+      "competitor_price": 180,
+      "retail_price": 200,
+      "reseller_price": 150,
+      "minimum_reseller_price": 140,
+      "reseller_share": 45,
+      "average_discount": 0.1
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.15
+        },
+        {
+          "action": "REDUCE_STOCK"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "OFFER_LIMITED_EXCLUSIVITY"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T17:28:58.874903",
+    "input": {
+      "supplier_price": 100,
+      "freight": 20,
+      "customs": 10,
+      "insurance": 5,
+      "local_transport": 5,
+      "selling_price": 200,
+      "minimum_price": 150,
+      "volume": 300,
+      "minimum_margin": 15,
+      "payment_days": 30,
+      "exclusivity_requested": true,
+      "market_demand_score": 75,
+      "supply_score": 80,
+      "strategic_score": 70,
+      "commitment_score": 78,
+      "inventory_level": 300,
+      "monthly_sales": 80,
+      "average_age_days": 60,
+      "competitor_price": 180,
+      "retail_price": 200,
+      "reseller_price": 150,
+      "minimum_reseller_price": 140,
+      "reseller_share": 45,
+      "average_discount": 0.1
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.15
+        },
+        {
+          "action": "REDUCE_STOCK"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "OFFER_LIMITED_EXCLUSIVITY"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T17:29:58.908312",
+    "input": {
+      "supplier_price": 100,
+      "freight": 20,
+      "customs": 10,
+      "insurance": 5,
+      "local_transport": 5,
+      "selling_price": 200,
+      "minimum_price": 150,
+      "volume": 300,
+      "minimum_margin": 15,
+      "payment_days": 30,
+      "exclusivity_requested": true,
+      "market_demand_score": 75,
+      "supply_score": 80,
+      "strategic_score": 70,
+      "commitment_score": 78,
+      "inventory_level": 300,
+      "monthly_sales": 80,
+      "average_age_days": 60,
+      "competitor_price": 180,
+      "retail_price": 200,
+      "reseller_price": 150,
+      "minimum_reseller_price": 140,
+      "reseller_share": 45,
+      "average_discount": 0.1
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.15
+        },
+        {
+          "action": "REDUCE_STOCK"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "OFFER_LIMITED_EXCLUSIVITY"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T17:30:36.448180",
+    "input": {
+      "supplier_price": 100,
+      "freight": 20,
+      "customs": 10,
+      "insurance": 5,
+      "local_transport": 5,
+      "selling_price": 200,
+      "minimum_price": 150,
+      "volume": 300,
+      "minimum_margin": 15,
+      "payment_days": 30,
+      "exclusivity_requested": true,
+      "market_demand_score": 75,
+      "supply_score": 80,
+      "strategic_score": 70,
+      "commitment_score": 78,
+      "inventory_level": 300,
+      "monthly_sales": 80,
+      "average_age_days": 60,
+      "competitor_price": 180,
+      "retail_price": 200,
+      "reseller_price": 150,
+      "minimum_reseller_price": 140,
+      "reseller_share": 45,
+      "average_discount": 0.1
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.15
+        },
+        {
+          "action": "REDUCE_STOCK"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "OFFER_LIMITED_EXCLUSIVITY"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T17:31:36.449998",
+    "input": {
+      "supplier_price": 100,
+      "freight": 20,
+      "customs": 10,
+      "insurance": 5,
+      "local_transport": 5,
+      "selling_price": 200,
+      "minimum_price": 150,
+      "volume": 300,
+      "minimum_margin": 15,
+      "payment_days": 30,
+      "exclusivity_requested": true,
+      "market_demand_score": 75,
+      "supply_score": 80,
+      "strategic_score": 70,
+      "commitment_score": 78,
+      "inventory_level": 300,
+      "monthly_sales": 80,
+      "average_age_days": 60,
+      "competitor_price": 180,
+      "retail_price": 200,
+      "reseller_price": 150,
+      "minimum_reseller_price": 140,
+      "reseller_share": 45,
+      "average_discount": 0.1
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.15
+        },
+        {
+          "action": "REDUCE_STOCK"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "OFFER_LIMITED_EXCLUSIVITY"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T17:32:36.460275",
+    "input": {
+      "supplier_price": 100,
+      "freight": 20,
+      "customs": 10,
+      "insurance": 5,
+      "local_transport": 5,
+      "selling_price": 200,
+      "minimum_price": 150,
+      "volume": 300,
+      "minimum_margin": 15,
+      "payment_days": 30,
+      "exclusivity_requested": true,
+      "market_demand_score": 75,
+      "supply_score": 80,
+      "strategic_score": 70,
+      "commitment_score": 78,
+      "inventory_level": 300,
+      "monthly_sales": 80,
+      "average_age_days": 60,
+      "competitor_price": 180,
+      "retail_price": 200,
+      "reseller_price": 150,
+      "minimum_reseller_price": 140,
+      "reseller_share": 45,
+      "average_discount": 0.1
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.15
+        },
+        {
+          "action": "REDUCE_STOCK"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "OFFER_LIMITED_EXCLUSIVITY"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T17:33:36.491043",
+    "input": {
+      "supplier_price": 100,
+      "freight": 20,
+      "customs": 10,
+      "insurance": 5,
+      "local_transport": 5,
+      "selling_price": 200,
+      "minimum_price": 150,
+      "volume": 300,
+      "minimum_margin": 15,
+      "payment_days": 30,
+      "exclusivity_requested": true,
+      "market_demand_score": 75,
+      "supply_score": 80,
+      "strategic_score": 70,
+      "commitment_score": 78,
+      "inventory_level": 300,
+      "monthly_sales": 80,
+      "average_age_days": 60,
+      "competitor_price": 180,
+      "retail_price": 200,
+      "reseller_price": 150,
+      "minimum_reseller_price": 140,
+      "reseller_share": 45,
+      "average_discount": 0.1
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.15
+        },
+        {
+          "action": "REDUCE_STOCK"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "OFFER_LIMITED_EXCLUSIVITY"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T17:34:36.521314",
+    "input": {
+      "supplier_price": 100,
+      "freight": 20,
+      "customs": 10,
+      "insurance": 5,
+      "local_transport": 5,
+      "selling_price": 200,
+      "minimum_price": 150,
+      "volume": 300,
+      "minimum_margin": 15,
+      "payment_days": 30,
+      "exclusivity_requested": true,
+      "market_demand_score": 75,
+      "supply_score": 80,
+      "strategic_score": 70,
+      "commitment_score": 78,
+      "inventory_level": 300,
+      "monthly_sales": 80,
+      "average_age_days": 60,
+      "competitor_price": 180,
+      "retail_price": 200,
+      "reseller_price": 150,
+      "minimum_reseller_price": 140,
+      "reseller_share": 45,
+      "average_discount": 0.1
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.15
+        },
+        {
+          "action": "REDUCE_STOCK"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "OFFER_LIMITED_EXCLUSIVITY"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T17:35:00.021485",
+    "input": {
+      "supplier_price": 100,
+      "freight": 20,
+      "customs": 10,
+      "insurance": 5,
+      "local_transport": 5,
+      "selling_price": 200,
+      "minimum_price": 150,
+      "volume": 300,
+      "minimum_margin": 15,
+      "payment_days": 30,
+      "exclusivity_requested": true,
+      "market_demand_score": 75,
+      "supply_score": 80,
+      "strategic_score": 70,
+      "commitment_score": 78,
+      "inventory_level": 300,
+      "monthly_sales": 80,
+      "average_age_days": 60,
+      "competitor_price": 180,
+      "retail_price": 200,
+      "reseller_price": 150,
+      "minimum_reseller_price": 140,
+      "reseller_share": 45,
+      "average_discount": 0.1
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.15
+        },
+        {
+          "action": "REDUCE_STOCK"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "OFFER_LIMITED_EXCLUSIVITY"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T17:36:00.024747",
+    "input": {
+      "supplier_price": 100,
+      "freight": 20,
+      "customs": 10,
+      "insurance": 5,
+      "local_transport": 5,
+      "selling_price": 200,
+      "minimum_price": 150,
+      "volume": 300,
+      "minimum_margin": 15,
+      "payment_days": 30,
+      "exclusivity_requested": true,
+      "market_demand_score": 75,
+      "supply_score": 80,
+      "strategic_score": 70,
+      "commitment_score": 78,
+      "inventory_level": 300,
+      "monthly_sales": 80,
+      "average_age_days": 60,
+      "competitor_price": 180,
+      "retail_price": 200,
+      "reseller_price": 150,
+      "minimum_reseller_price": 140,
+      "reseller_share": 45,
+      "average_discount": 0.1
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.15
+        },
+        {
+          "action": "REDUCE_STOCK"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "OFFER_LIMITED_EXCLUSIVITY"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T17:37:00.078087",
+    "input": {
+      "supplier_price": 100,
+      "freight": 20,
+      "customs": 10,
+      "insurance": 5,
+      "local_transport": 5,
+      "selling_price": 200,
+      "minimum_price": 150,
+      "volume": 300,
+      "minimum_margin": 15,
+      "payment_days": 30,
+      "exclusivity_requested": true,
+      "market_demand_score": 75,
+      "supply_score": 80,
+      "strategic_score": 70,
+      "commitment_score": 78,
+      "inventory_level": 300,
+      "monthly_sales": 80,
+      "average_age_days": 60,
+      "competitor_price": 180,
+      "retail_price": 200,
+      "reseller_price": 150,
+      "minimum_reseller_price": 140,
+      "reseller_share": 45,
+      "average_discount": 0.1
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.15
+        },
+        {
+          "action": "REDUCE_STOCK"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "OFFER_LIMITED_EXCLUSIVITY"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T17:38:00.105287",
+    "input": {
+      "supplier_price": 100,
+      "freight": 20,
+      "customs": 10,
+      "insurance": 5,
+      "local_transport": 5,
+      "selling_price": 200,
+      "minimum_price": 150,
+      "volume": 300,
+      "minimum_margin": 15,
+      "payment_days": 30,
+      "exclusivity_requested": true,
+      "market_demand_score": 75,
+      "supply_score": 80,
+      "strategic_score": 70,
+      "commitment_score": 78,
+      "inventory_level": 300,
+      "monthly_sales": 80,
+      "average_age_days": 60,
+      "competitor_price": 180,
+      "retail_price": 200,
+      "reseller_price": 150,
+      "minimum_reseller_price": 140,
+      "reseller_share": 45,
+      "average_discount": 0.1
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.15
+        },
+        {
+          "action": "REDUCE_STOCK"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "OFFER_LIMITED_EXCLUSIVITY"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T17:39:00.133584",
+    "input": {
+      "supplier_price": 100,
+      "freight": 20,
+      "customs": 10,
+      "insurance": 5,
+      "local_transport": 5,
+      "selling_price": 200,
+      "minimum_price": 150,
+      "volume": 300,
+      "minimum_margin": 15,
+      "payment_days": 30,
+      "exclusivity_requested": true,
+      "market_demand_score": 75,
+      "supply_score": 80,
+      "strategic_score": 70,
+      "commitment_score": 78,
+      "inventory_level": 300,
+      "monthly_sales": 80,
+      "average_age_days": 60,
+      "competitor_price": 180,
+      "retail_price": 200,
+      "reseller_price": 150,
+      "minimum_reseller_price": 140,
+      "reseller_share": 45,
+      "average_discount": 0.1
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.15
+        },
+        {
+          "action": "REDUCE_STOCK"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "OFFER_LIMITED_EXCLUSIVITY"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T17:40:15.210315",
+    "input": {
+      "supplier_price": 100.0,
+      "freight": 20.0,
+      "customs": 10.0,
+      "insurance": 5.0,
+      "local_transport": 5.0,
+      "selling_price": 200.0,
+      "minimum_price": 150.0,
+      "volume": 300,
+      "minimum_margin": 15.0,
+      "payment_days": 30,
+      "exclusivity_requested": true,
+      "market_demand_score": 75.0,
+      "supply_score": 80.0,
+      "strategic_score": 70.0,
+      "commitment_score": 78.0,
+      "inventory_level": 300,
+      "monthly_sales": 80,
+      "average_age_days": 60,
+      "competitor_price": 180.0,
+      "retail_price": 200.0,
+      "reseller_price": 150.0,
+      "minimum_reseller_price": 140.0,
+      "reseller_share": 45.0,
+      "average_discount": 0.1
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.15
+        },
+        {
+          "action": "REDUCE_STOCK"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "OFFER_LIMITED_EXCLUSIVITY"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T17:40:15.212740",
+    "input": {
+      "supplier_price": 120.0,
+      "freight": 25.0,
+      "customs": 15.0,
+      "insurance": 5.0,
+      "local_transport": 5.0,
+      "selling_price": 220.0,
+      "minimum_price": 160.0,
+      "volume": 500,
+      "minimum_margin": 15.0,
+      "payment_days": 45,
+      "exclusivity_requested": true,
+      "market_demand_score": 85.0,
+      "supply_score": 90.0,
+      "strategic_score": 80.0,
+      "commitment_score": 85.0,
+      "inventory_level": 500,
+      "monthly_sales": 100,
+      "average_age_days": 120,
+      "competitor_price": 200.0,
+      "retail_price": 220.0,
+      "reseller_price": 160.0,
+      "minimum_reseller_price": 150.0,
+      "reseller_share": 50.0,
+      "average_discount": 0.15
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.07
+        },
+        {
+          "action": "REDUCE_STOCK"
+        },
+        {
+          "action": "REDUCE_RESELLER_DEPENDENCY"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "OFFER_LIMITED_EXCLUSIVITY"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T17:40:15.251324",
+    "input": {
+      "supplier_price": 90.0,
+      "freight": 15.0,
+      "customs": 8.0,
+      "insurance": 4.0,
+      "local_transport": 3.0,
+      "selling_price": 160.0,
+      "minimum_price": 140.0,
+      "volume": 100,
+      "minimum_margin": 15.0,
+      "payment_days": 15,
+      "exclusivity_requested": false,
+      "market_demand_score": 60.0,
+      "supply_score": 70.0,
+      "strategic_score": 65.0,
+      "commitment_score": 60.0,
+      "inventory_level": 50,
+      "monthly_sales": 120,
+      "average_age_days": 20,
+      "competitor_price": 150.0,
+      "retail_price": 160.0,
+      "reseller_price": 140.0,
+      "minimum_reseller_price": 130.0,
+      "reseller_share": 20.0,
+      "average_discount": 0.05
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.05
+        },
+        {
+          "action": "REORDER_STOCK"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "ACCEPT"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T17:41:15.280200",
+    "input": {
+      "supplier_price": 100.0,
+      "freight": 20.0,
+      "customs": 10.0,
+      "insurance": 5.0,
+      "local_transport": 5.0,
+      "selling_price": 200.0,
+      "minimum_price": 150.0,
+      "volume": 300,
+      "minimum_margin": 15.0,
+      "payment_days": 30,
+      "exclusivity_requested": true,
+      "market_demand_score": 75.0,
+      "supply_score": 80.0,
+      "strategic_score": 70.0,
+      "commitment_score": 78.0,
+      "inventory_level": 300,
+      "monthly_sales": 80,
+      "average_age_days": 60,
+      "competitor_price": 180.0,
+      "retail_price": 200.0,
+      "reseller_price": 150.0,
+      "minimum_reseller_price": 140.0,
+      "reseller_share": 45.0,
+      "average_discount": 0.1
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.15
+        },
+        {
+          "action": "REDUCE_STOCK"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "OFFER_LIMITED_EXCLUSIVITY"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T17:41:15.320179",
+    "input": {
+      "supplier_price": 120.0,
+      "freight": 25.0,
+      "customs": 15.0,
+      "insurance": 5.0,
+      "local_transport": 5.0,
+      "selling_price": 220.0,
+      "minimum_price": 160.0,
+      "volume": 500,
+      "minimum_margin": 15.0,
+      "payment_days": 45,
+      "exclusivity_requested": true,
+      "market_demand_score": 85.0,
+      "supply_score": 90.0,
+      "strategic_score": 80.0,
+      "commitment_score": 85.0,
+      "inventory_level": 500,
+      "monthly_sales": 100,
+      "average_age_days": 120,
+      "competitor_price": 200.0,
+      "retail_price": 220.0,
+      "reseller_price": 160.0,
+      "minimum_reseller_price": 150.0,
+      "reseller_share": 50.0,
+      "average_discount": 0.15
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.07
+        },
+        {
+          "action": "REDUCE_STOCK"
+        },
+        {
+          "action": "REDUCE_RESELLER_DEPENDENCY"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "OFFER_LIMITED_EXCLUSIVITY"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T17:41:15.348728",
+    "input": {
+      "supplier_price": 90.0,
+      "freight": 15.0,
+      "customs": 8.0,
+      "insurance": 4.0,
+      "local_transport": 3.0,
+      "selling_price": 160.0,
+      "minimum_price": 140.0,
+      "volume": 100,
+      "minimum_margin": 15.0,
+      "payment_days": 15,
+      "exclusivity_requested": false,
+      "market_demand_score": 60.0,
+      "supply_score": 70.0,
+      "strategic_score": 65.0,
+      "commitment_score": 60.0,
+      "inventory_level": 50,
+      "monthly_sales": 120,
+      "average_age_days": 20,
+      "competitor_price": 150.0,
+      "retail_price": 160.0,
+      "reseller_price": 140.0,
+      "minimum_reseller_price": 130.0,
+      "reseller_share": 20.0,
+      "average_discount": 0.05
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.05
+        },
+        {
+          "action": "REORDER_STOCK"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "ACCEPT"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T17:42:15.374842",
+    "input": {
+      "supplier_price": 100.0,
+      "freight": 20.0,
+      "customs": 10.0,
+      "insurance": 5.0,
+      "local_transport": 5.0,
+      "selling_price": 200.0,
+      "minimum_price": 150.0,
+      "volume": 300,
+      "minimum_margin": 15.0,
+      "payment_days": 30,
+      "exclusivity_requested": true,
+      "market_demand_score": 75.0,
+      "supply_score": 80.0,
+      "strategic_score": 70.0,
+      "commitment_score": 78.0,
+      "inventory_level": 300,
+      "monthly_sales": 80,
+      "average_age_days": 60,
+      "competitor_price": 180.0,
+      "retail_price": 200.0,
+      "reseller_price": 150.0,
+      "minimum_reseller_price": 140.0,
+      "reseller_share": 45.0,
+      "average_discount": 0.1
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.15
+        },
+        {
+          "action": "REDUCE_STOCK"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "OFFER_LIMITED_EXCLUSIVITY"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T17:42:15.402567",
+    "input": {
+      "supplier_price": 120.0,
+      "freight": 25.0,
+      "customs": 15.0,
+      "insurance": 5.0,
+      "local_transport": 5.0,
+      "selling_price": 220.0,
+      "minimum_price": 160.0,
+      "volume": 500,
+      "minimum_margin": 15.0,
+      "payment_days": 45,
+      "exclusivity_requested": true,
+      "market_demand_score": 85.0,
+      "supply_score": 90.0,
+      "strategic_score": 80.0,
+      "commitment_score": 85.0,
+      "inventory_level": 500,
+      "monthly_sales": 100,
+      "average_age_days": 120,
+      "competitor_price": 200.0,
+      "retail_price": 220.0,
+      "reseller_price": 160.0,
+      "minimum_reseller_price": 150.0,
+      "reseller_share": 50.0,
+      "average_discount": 0.15
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.07
+        },
+        {
+          "action": "REDUCE_STOCK"
+        },
+        {
+          "action": "REDUCE_RESELLER_DEPENDENCY"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "OFFER_LIMITED_EXCLUSIVITY"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T17:42:15.437796",
+    "input": {
+      "supplier_price": 90.0,
+      "freight": 15.0,
+      "customs": 8.0,
+      "insurance": 4.0,
+      "local_transport": 3.0,
+      "selling_price": 160.0,
+      "minimum_price": 140.0,
+      "volume": 100,
+      "minimum_margin": 15.0,
+      "payment_days": 15,
+      "exclusivity_requested": false,
+      "market_demand_score": 60.0,
+      "supply_score": 70.0,
+      "strategic_score": 65.0,
+      "commitment_score": 60.0,
+      "inventory_level": 50,
+      "monthly_sales": 120,
+      "average_age_days": 20,
+      "competitor_price": 150.0,
+      "retail_price": 160.0,
+      "reseller_price": 140.0,
+      "minimum_reseller_price": 130.0,
+      "reseller_share": 20.0,
+      "average_discount": 0.05
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.05
+        },
+        {
+          "action": "REORDER_STOCK"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "ACCEPT"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T17:44:33.343946",
+    "input": {
+      "supplier_price": 100.0,
+      "freight": 20.0,
+      "customs": 10.0,
+      "insurance": 5.0,
+      "local_transport": 5.0,
+      "selling_price": 200.0,
+      "minimum_price": 150.0,
+      "volume": 300,
+      "minimum_margin": 15.0,
+      "payment_days": 30,
+      "exclusivity_requested": true,
+      "market_demand_score": 75.0,
+      "supply_score": 80.0,
+      "strategic_score": 70.0,
+      "commitment_score": 78.0,
+      "inventory_level": 300,
+      "monthly_sales": 80,
+      "average_age_days": 60,
+      "competitor_price": 180.0,
+      "retail_price": 200.0,
+      "reseller_price": 150.0,
+      "minimum_reseller_price": 140.0,
+      "reseller_share": 45.0,
+      "average_discount": 0.1
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.15
+        },
+        {
+          "action": "REDUCE_STOCK"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "OFFER_LIMITED_EXCLUSIVITY"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T17:44:33.346383",
+    "input": {
+      "supplier_price": 120.0,
+      "freight": 25.0,
+      "customs": 15.0,
+      "insurance": 5.0,
+      "local_transport": 5.0,
+      "selling_price": 220.0,
+      "minimum_price": 160.0,
+      "volume": 500,
+      "minimum_margin": 15.0,
+      "payment_days": 45,
+      "exclusivity_requested": true,
+      "market_demand_score": 85.0,
+      "supply_score": 90.0,
+      "strategic_score": 80.0,
+      "commitment_score": 85.0,
+      "inventory_level": 500,
+      "monthly_sales": 100,
+      "average_age_days": 120,
+      "competitor_price": 200.0,
+      "retail_price": 220.0,
+      "reseller_price": 160.0,
+      "minimum_reseller_price": 150.0,
+      "reseller_share": 50.0,
+      "average_discount": 0.15
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.07
+        },
+        {
+          "action": "REDUCE_STOCK"
+        },
+        {
+          "action": "REDUCE_RESELLER_DEPENDENCY"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "OFFER_LIMITED_EXCLUSIVITY"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T17:44:33.381849",
+    "input": {
+      "supplier_price": 90.0,
+      "freight": 15.0,
+      "customs": 8.0,
+      "insurance": 4.0,
+      "local_transport": 3.0,
+      "selling_price": 160.0,
+      "minimum_price": 140.0,
+      "volume": 100,
+      "minimum_margin": 15.0,
+      "payment_days": 15,
+      "exclusivity_requested": false,
+      "market_demand_score": 60.0,
+      "supply_score": 70.0,
+      "strategic_score": 65.0,
+      "commitment_score": 60.0,
+      "inventory_level": 50,
+      "monthly_sales": 120,
+      "average_age_days": 20,
+      "competitor_price": 150.0,
+      "retail_price": 160.0,
+      "reseller_price": 140.0,
+      "minimum_reseller_price": 130.0,
+      "reseller_share": 20.0,
+      "average_discount": 0.05
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.05
+        },
+        {
+          "action": "REORDER_STOCK"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "ACCEPT"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T18:42:28.340496",
+    "input": {
+      "supplier_price": 100.0,
+      "freight": 20.0,
+      "customs": 10.0,
+      "insurance": 5.0,
+      "local_transport": 5.0,
+      "selling_price": 200.0,
+      "minimum_price": 150.0,
+      "volume": 300,
+      "minimum_margin": 15.0,
+      "payment_days": 30,
+      "exclusivity_requested": true,
+      "market_demand_score": 75.0,
+      "supply_score": 80.0,
+      "strategic_score": 70.0,
+      "commitment_score": 78.0,
+      "inventory_level": 300,
+      "monthly_sales": 80,
+      "average_age_days": 60,
+      "competitor_price": 180.0,
+      "retail_price": 200.0,
+      "reseller_price": 150.0,
+      "minimum_reseller_price": 140.0,
+      "reseller_share": 45.0,
+      "average_discount": 0.1
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.15
+        },
+        {
+          "action": "REDUCE_STOCK"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "OFFER_LIMITED_EXCLUSIVITY"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T18:42:28.343409",
+    "input": {
+      "supplier_price": 120.0,
+      "freight": 25.0,
+      "customs": 15.0,
+      "insurance": 5.0,
+      "local_transport": 5.0,
+      "selling_price": 220.0,
+      "minimum_price": 160.0,
+      "volume": 500,
+      "minimum_margin": 15.0,
+      "payment_days": 45,
+      "exclusivity_requested": true,
+      "market_demand_score": 85.0,
+      "supply_score": 90.0,
+      "strategic_score": 80.0,
+      "commitment_score": 85.0,
+      "inventory_level": 500,
+      "monthly_sales": 100,
+      "average_age_days": 120,
+      "competitor_price": 200.0,
+      "retail_price": 220.0,
+      "reseller_price": 160.0,
+      "minimum_reseller_price": 150.0,
+      "reseller_share": 50.0,
+      "average_discount": 0.15
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.07
+        },
+        {
+          "action": "REDUCE_STOCK"
+        },
+        {
+          "action": "REDUCE_RESELLER_DEPENDENCY"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "OFFER_FULL_EXCLUSIVITY"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T18:42:28.373944",
+    "input": {
+      "supplier_price": 90.0,
+      "freight": 15.0,
+      "customs": 8.0,
+      "insurance": 4.0,
+      "local_transport": 3.0,
+      "selling_price": 160.0,
+      "minimum_price": 140.0,
+      "volume": 100,
+      "minimum_margin": 15.0,
+      "payment_days": 15,
+      "exclusivity_requested": false,
+      "market_demand_score": 60.0,
+      "supply_score": 70.0,
+      "strategic_score": 65.0,
+      "commitment_score": 60.0,
+      "inventory_level": 50,
+      "monthly_sales": 120,
+      "average_age_days": 20,
+      "competitor_price": 150.0,
+      "retail_price": 160.0,
+      "reseller_price": 140.0,
+      "minimum_reseller_price": 130.0,
+      "reseller_share": 20.0,
+      "average_discount": 0.05
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.05
+        },
+        {
+          "action": "REORDER_STOCK"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "ACCEPT"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T18:43:28.407901",
+    "input": {
+      "supplier_price": 100.0,
+      "freight": 20.0,
+      "customs": 10.0,
+      "insurance": 5.0,
+      "local_transport": 5.0,
+      "selling_price": 200.0,
+      "minimum_price": 150.0,
+      "volume": 300,
+      "minimum_margin": 15.0,
+      "payment_days": 30,
+      "exclusivity_requested": true,
+      "market_demand_score": 75.0,
+      "supply_score": 80.0,
+      "strategic_score": 70.0,
+      "commitment_score": 78.0,
+      "inventory_level": 300,
+      "monthly_sales": 80,
+      "average_age_days": 60,
+      "competitor_price": 180.0,
+      "retail_price": 200.0,
+      "reseller_price": 150.0,
+      "minimum_reseller_price": 140.0,
+      "reseller_share": 45.0,
+      "average_discount": 0.1
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.15
+        },
+        {
+          "action": "REDUCE_STOCK"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "OFFER_LIMITED_EXCLUSIVITY"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T18:43:28.448700",
+    "input": {
+      "supplier_price": 120.0,
+      "freight": 25.0,
+      "customs": 15.0,
+      "insurance": 5.0,
+      "local_transport": 5.0,
+      "selling_price": 220.0,
+      "minimum_price": 160.0,
+      "volume": 500,
+      "minimum_margin": 15.0,
+      "payment_days": 45,
+      "exclusivity_requested": true,
+      "market_demand_score": 85.0,
+      "supply_score": 90.0,
+      "strategic_score": 80.0,
+      "commitment_score": 85.0,
+      "inventory_level": 500,
+      "monthly_sales": 100,
+      "average_age_days": 120,
+      "competitor_price": 200.0,
+      "retail_price": 220.0,
+      "reseller_price": 160.0,
+      "minimum_reseller_price": 150.0,
+      "reseller_share": 50.0,
+      "average_discount": 0.15
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.07
+        },
+        {
+          "action": "REDUCE_STOCK"
+        },
+        {
+          "action": "REDUCE_RESELLER_DEPENDENCY"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "OFFER_FULL_EXCLUSIVITY"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T18:43:28.473604",
+    "input": {
+      "supplier_price": 90.0,
+      "freight": 15.0,
+      "customs": 8.0,
+      "insurance": 4.0,
+      "local_transport": 3.0,
+      "selling_price": 160.0,
+      "minimum_price": 140.0,
+      "volume": 100,
+      "minimum_margin": 15.0,
+      "payment_days": 15,
+      "exclusivity_requested": false,
+      "market_demand_score": 60.0,
+      "supply_score": 70.0,
+      "strategic_score": 65.0,
+      "commitment_score": 60.0,
+      "inventory_level": 50,
+      "monthly_sales": 120,
+      "average_age_days": 20,
+      "competitor_price": 150.0,
+      "retail_price": 160.0,
+      "reseller_price": 140.0,
+      "minimum_reseller_price": 130.0,
+      "reseller_share": 20.0,
+      "average_discount": 0.05
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.05
+        },
+        {
+          "action": "REORDER_STOCK"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "ACCEPT"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T18:44:28.498682",
+    "input": {
+      "supplier_price": 100.0,
+      "freight": 20.0,
+      "customs": 10.0,
+      "insurance": 5.0,
+      "local_transport": 5.0,
+      "selling_price": 200.0,
+      "minimum_price": 150.0,
+      "volume": 300,
+      "minimum_margin": 15.0,
+      "payment_days": 30,
+      "exclusivity_requested": true,
+      "market_demand_score": 75.0,
+      "supply_score": 80.0,
+      "strategic_score": 70.0,
+      "commitment_score": 78.0,
+      "inventory_level": 300,
+      "monthly_sales": 80,
+      "average_age_days": 60,
+      "competitor_price": 180.0,
+      "retail_price": 200.0,
+      "reseller_price": 150.0,
+      "minimum_reseller_price": 140.0,
+      "reseller_share": 45.0,
+      "average_discount": 0.1
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.15
+        },
+        {
+          "action": "REDUCE_STOCK"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "OFFER_LIMITED_EXCLUSIVITY"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T18:44:28.529998",
+    "input": {
+      "supplier_price": 120.0,
+      "freight": 25.0,
+      "customs": 15.0,
+      "insurance": 5.0,
+      "local_transport": 5.0,
+      "selling_price": 220.0,
+      "minimum_price": 160.0,
+      "volume": 500,
+      "minimum_margin": 15.0,
+      "payment_days": 45,
+      "exclusivity_requested": true,
+      "market_demand_score": 85.0,
+      "supply_score": 90.0,
+      "strategic_score": 80.0,
+      "commitment_score": 85.0,
+      "inventory_level": 500,
+      "monthly_sales": 100,
+      "average_age_days": 120,
+      "competitor_price": 200.0,
+      "retail_price": 220.0,
+      "reseller_price": 160.0,
+      "minimum_reseller_price": 150.0,
+      "reseller_share": 50.0,
+      "average_discount": 0.15
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.07
+        },
+        {
+          "action": "REDUCE_STOCK"
+        },
+        {
+          "action": "REDUCE_RESELLER_DEPENDENCY"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "OFFER_FULL_EXCLUSIVITY"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T18:44:28.548998",
+    "input": {
+      "supplier_price": 90.0,
+      "freight": 15.0,
+      "customs": 8.0,
+      "insurance": 4.0,
+      "local_transport": 3.0,
+      "selling_price": 160.0,
+      "minimum_price": 140.0,
+      "volume": 100,
+      "minimum_margin": 15.0,
+      "payment_days": 15,
+      "exclusivity_requested": false,
+      "market_demand_score": 60.0,
+      "supply_score": 70.0,
+      "strategic_score": 65.0,
+      "commitment_score": 60.0,
+      "inventory_level": 50,
+      "monthly_sales": 120,
+      "average_age_days": 20,
+      "competitor_price": 150.0,
+      "retail_price": 160.0,
+      "reseller_price": 140.0,
+      "minimum_reseller_price": 130.0,
+      "reseller_share": 20.0,
+      "average_discount": 0.05
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.05
+        },
+        {
+          "action": "REORDER_STOCK"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "ACCEPT"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T18:45:28.603722",
+    "input": {
+      "supplier_price": 100.0,
+      "freight": 20.0,
+      "customs": 10.0,
+      "insurance": 5.0,
+      "local_transport": 5.0,
+      "selling_price": 200.0,
+      "minimum_price": 150.0,
+      "volume": 300,
+      "minimum_margin": 15.0,
+      "payment_days": 30,
+      "exclusivity_requested": true,
+      "market_demand_score": 75.0,
+      "supply_score": 80.0,
+      "strategic_score": 70.0,
+      "commitment_score": 78.0,
+      "inventory_level": 300,
+      "monthly_sales": 80,
+      "average_age_days": 60,
+      "competitor_price": 180.0,
+      "retail_price": 200.0,
+      "reseller_price": 150.0,
+      "minimum_reseller_price": 140.0,
+      "reseller_share": 45.0,
+      "average_discount": 0.1
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.15
+        },
+        {
+          "action": "REDUCE_STOCK"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "OFFER_LIMITED_EXCLUSIVITY"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T18:45:28.633747",
+    "input": {
+      "supplier_price": 120.0,
+      "freight": 25.0,
+      "customs": 15.0,
+      "insurance": 5.0,
+      "local_transport": 5.0,
+      "selling_price": 220.0,
+      "minimum_price": 160.0,
+      "volume": 500,
+      "minimum_margin": 15.0,
+      "payment_days": 45,
+      "exclusivity_requested": true,
+      "market_demand_score": 85.0,
+      "supply_score": 90.0,
+      "strategic_score": 80.0,
+      "commitment_score": 85.0,
+      "inventory_level": 500,
+      "monthly_sales": 100,
+      "average_age_days": 120,
+      "competitor_price": 200.0,
+      "retail_price": 220.0,
+      "reseller_price": 160.0,
+      "minimum_reseller_price": 150.0,
+      "reseller_share": 50.0,
+      "average_discount": 0.15
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.07
+        },
+        {
+          "action": "REDUCE_STOCK"
+        },
+        {
+          "action": "REDUCE_RESELLER_DEPENDENCY"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "OFFER_FULL_EXCLUSIVITY"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T18:45:28.664763",
+    "input": {
+      "supplier_price": 90.0,
+      "freight": 15.0,
+      "customs": 8.0,
+      "insurance": 4.0,
+      "local_transport": 3.0,
+      "selling_price": 160.0,
+      "minimum_price": 140.0,
+      "volume": 100,
+      "minimum_margin": 15.0,
+      "payment_days": 15,
+      "exclusivity_requested": false,
+      "market_demand_score": 60.0,
+      "supply_score": 70.0,
+      "strategic_score": 65.0,
+      "commitment_score": 60.0,
+      "inventory_level": 50,
+      "monthly_sales": 120,
+      "average_age_days": 20,
+      "competitor_price": 150.0,
+      "retail_price": 160.0,
+      "reseller_price": 140.0,
+      "minimum_reseller_price": 130.0,
+      "reseller_share": 20.0,
+      "average_discount": 0.05
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.05
+        },
+        {
+          "action": "REORDER_STOCK"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "ACCEPT"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T18:46:28.704236",
+    "input": {
+      "supplier_price": 100.0,
+      "freight": 20.0,
+      "customs": 10.0,
+      "insurance": 5.0,
+      "local_transport": 5.0,
+      "selling_price": 200.0,
+      "minimum_price": 150.0,
+      "volume": 300,
+      "minimum_margin": 15.0,
+      "payment_days": 30,
+      "exclusivity_requested": true,
+      "market_demand_score": 75.0,
+      "supply_score": 80.0,
+      "strategic_score": 70.0,
+      "commitment_score": 78.0,
+      "inventory_level": 300,
+      "monthly_sales": 80,
+      "average_age_days": 60,
+      "competitor_price": 180.0,
+      "retail_price": 200.0,
+      "reseller_price": 150.0,
+      "minimum_reseller_price": 140.0,
+      "reseller_share": 45.0,
+      "average_discount": 0.1
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.15
+        },
+        {
+          "action": "REDUCE_STOCK"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "OFFER_LIMITED_EXCLUSIVITY"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T18:46:28.805818",
+    "input": {
+      "supplier_price": 120.0,
+      "freight": 25.0,
+      "customs": 15.0,
+      "insurance": 5.0,
+      "local_transport": 5.0,
+      "selling_price": 220.0,
+      "minimum_price": 160.0,
+      "volume": 500,
+      "minimum_margin": 15.0,
+      "payment_days": 45,
+      "exclusivity_requested": true,
+      "market_demand_score": 85.0,
+      "supply_score": 90.0,
+      "strategic_score": 80.0,
+      "commitment_score": 85.0,
+      "inventory_level": 500,
+      "monthly_sales": 100,
+      "average_age_days": 120,
+      "competitor_price": 200.0,
+      "retail_price": 220.0,
+      "reseller_price": 160.0,
+      "minimum_reseller_price": 150.0,
+      "reseller_share": 50.0,
+      "average_discount": 0.15
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.07
+        },
+        {
+          "action": "REDUCE_STOCK"
+        },
+        {
+          "action": "REDUCE_RESELLER_DEPENDENCY"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "OFFER_FULL_EXCLUSIVITY"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T18:46:28.891093",
+    "input": {
+      "supplier_price": 90.0,
+      "freight": 15.0,
+      "customs": 8.0,
+      "insurance": 4.0,
+      "local_transport": 3.0,
+      "selling_price": 160.0,
+      "minimum_price": 140.0,
+      "volume": 100,
+      "minimum_margin": 15.0,
+      "payment_days": 15,
+      "exclusivity_requested": false,
+      "market_demand_score": 60.0,
+      "supply_score": 70.0,
+      "strategic_score": 65.0,
+      "commitment_score": 60.0,
+      "inventory_level": 50,
+      "monthly_sales": 120,
+      "average_age_days": 20,
+      "competitor_price": 150.0,
+      "retail_price": 160.0,
+      "reseller_price": 140.0,
+      "minimum_reseller_price": 130.0,
+      "reseller_share": 20.0,
+      "average_discount": 0.05
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.05
+        },
+        {
+          "action": "REORDER_STOCK"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "ACCEPT"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T18:47:28.966656",
+    "input": {
+      "supplier_price": 100.0,
+      "freight": 20.0,
+      "customs": 10.0,
+      "insurance": 5.0,
+      "local_transport": 5.0,
+      "selling_price": 200.0,
+      "minimum_price": 150.0,
+      "volume": 300,
+      "minimum_margin": 15.0,
+      "payment_days": 30,
+      "exclusivity_requested": true,
+      "market_demand_score": 75.0,
+      "supply_score": 80.0,
+      "strategic_score": 70.0,
+      "commitment_score": 78.0,
+      "inventory_level": 300,
+      "monthly_sales": 80,
+      "average_age_days": 60,
+      "competitor_price": 180.0,
+      "retail_price": 200.0,
+      "reseller_price": 150.0,
+      "minimum_reseller_price": 140.0,
+      "reseller_share": 45.0,
+      "average_discount": 0.1
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.15
+        },
+        {
+          "action": "REDUCE_STOCK"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "OFFER_LIMITED_EXCLUSIVITY"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T18:47:29.046239",
+    "input": {
+      "supplier_price": 120.0,
+      "freight": 25.0,
+      "customs": 15.0,
+      "insurance": 5.0,
+      "local_transport": 5.0,
+      "selling_price": 220.0,
+      "minimum_price": 160.0,
+      "volume": 500,
+      "minimum_margin": 15.0,
+      "payment_days": 45,
+      "exclusivity_requested": true,
+      "market_demand_score": 85.0,
+      "supply_score": 90.0,
+      "strategic_score": 80.0,
+      "commitment_score": 85.0,
+      "inventory_level": 500,
+      "monthly_sales": 100,
+      "average_age_days": 120,
+      "competitor_price": 200.0,
+      "retail_price": 220.0,
+      "reseller_price": 160.0,
+      "minimum_reseller_price": 150.0,
+      "reseller_share": 50.0,
+      "average_discount": 0.15
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.07
+        },
+        {
+          "action": "REDUCE_STOCK"
+        },
+        {
+          "action": "REDUCE_RESELLER_DEPENDENCY"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "OFFER_FULL_EXCLUSIVITY"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T18:47:29.106828",
+    "input": {
+      "supplier_price": 90.0,
+      "freight": 15.0,
+      "customs": 8.0,
+      "insurance": 4.0,
+      "local_transport": 3.0,
+      "selling_price": 160.0,
+      "minimum_price": 140.0,
+      "volume": 100,
+      "minimum_margin": 15.0,
+      "payment_days": 15,
+      "exclusivity_requested": false,
+      "market_demand_score": 60.0,
+      "supply_score": 70.0,
+      "strategic_score": 65.0,
+      "commitment_score": 60.0,
+      "inventory_level": 50,
+      "monthly_sales": 120,
+      "average_age_days": 20,
+      "competitor_price": 150.0,
+      "retail_price": 160.0,
+      "reseller_price": 140.0,
+      "minimum_reseller_price": 130.0,
+      "reseller_share": 20.0,
+      "average_discount": 0.05
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.05
+        },
+        {
+          "action": "REORDER_STOCK"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "ACCEPT"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T18:48:29.161458",
+    "input": {
+      "supplier_price": 100.0,
+      "freight": 20.0,
+      "customs": 10.0,
+      "insurance": 5.0,
+      "local_transport": 5.0,
+      "selling_price": 200.0,
+      "minimum_price": 150.0,
+      "volume": 300,
+      "minimum_margin": 15.0,
+      "payment_days": 30,
+      "exclusivity_requested": true,
+      "market_demand_score": 75.0,
+      "supply_score": 80.0,
+      "strategic_score": 70.0,
+      "commitment_score": 78.0,
+      "inventory_level": 300,
+      "monthly_sales": 80,
+      "average_age_days": 60,
+      "competitor_price": 180.0,
+      "retail_price": 200.0,
+      "reseller_price": 150.0,
+      "minimum_reseller_price": 140.0,
+      "reseller_share": 45.0,
+      "average_discount": 0.1
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.15
+        },
+        {
+          "action": "REDUCE_STOCK"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "OFFER_LIMITED_EXCLUSIVITY"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T18:48:29.204774",
+    "input": {
+      "supplier_price": 120.0,
+      "freight": 25.0,
+      "customs": 15.0,
+      "insurance": 5.0,
+      "local_transport": 5.0,
+      "selling_price": 220.0,
+      "minimum_price": 160.0,
+      "volume": 500,
+      "minimum_margin": 15.0,
+      "payment_days": 45,
+      "exclusivity_requested": true,
+      "market_demand_score": 85.0,
+      "supply_score": 90.0,
+      "strategic_score": 80.0,
+      "commitment_score": 85.0,
+      "inventory_level": 500,
+      "monthly_sales": 100,
+      "average_age_days": 120,
+      "competitor_price": 200.0,
+      "retail_price": 220.0,
+      "reseller_price": 160.0,
+      "minimum_reseller_price": 150.0,
+      "reseller_share": 50.0,
+      "average_discount": 0.15
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.07
+        },
+        {
+          "action": "REDUCE_STOCK"
+        },
+        {
+          "action": "REDUCE_RESELLER_DEPENDENCY"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "OFFER_FULL_EXCLUSIVITY"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T18:48:29.233806",
+    "input": {
+      "supplier_price": 90.0,
+      "freight": 15.0,
+      "customs": 8.0,
+      "insurance": 4.0,
+      "local_transport": 3.0,
+      "selling_price": 160.0,
+      "minimum_price": 140.0,
+      "volume": 100,
+      "minimum_margin": 15.0,
+      "payment_days": 15,
+      "exclusivity_requested": false,
+      "market_demand_score": 60.0,
+      "supply_score": 70.0,
+      "strategic_score": 65.0,
+      "commitment_score": 60.0,
+      "inventory_level": 50,
+      "monthly_sales": 120,
+      "average_age_days": 20,
+      "competitor_price": 150.0,
+      "retail_price": 160.0,
+      "reseller_price": 140.0,
+      "minimum_reseller_price": 130.0,
+      "reseller_share": 20.0,
+      "average_discount": 0.05
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.05
+        },
+        {
+          "action": "REORDER_STOCK"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "ACCEPT"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T18:49:29.264870",
+    "input": {
+      "supplier_price": 100.0,
+      "freight": 20.0,
+      "customs": 10.0,
+      "insurance": 5.0,
+      "local_transport": 5.0,
+      "selling_price": 200.0,
+      "minimum_price": 150.0,
+      "volume": 300,
+      "minimum_margin": 15.0,
+      "payment_days": 30,
+      "exclusivity_requested": true,
+      "market_demand_score": 75.0,
+      "supply_score": 80.0,
+      "strategic_score": 70.0,
+      "commitment_score": 78.0,
+      "inventory_level": 300,
+      "monthly_sales": 80,
+      "average_age_days": 60,
+      "competitor_price": 180.0,
+      "retail_price": 200.0,
+      "reseller_price": 150.0,
+      "minimum_reseller_price": 140.0,
+      "reseller_share": 45.0,
+      "average_discount": 0.1
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.15
+        },
+        {
+          "action": "REDUCE_STOCK"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "OFFER_LIMITED_EXCLUSIVITY"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T18:49:29.301926",
+    "input": {
+      "supplier_price": 120.0,
+      "freight": 25.0,
+      "customs": 15.0,
+      "insurance": 5.0,
+      "local_transport": 5.0,
+      "selling_price": 220.0,
+      "minimum_price": 160.0,
+      "volume": 500,
+      "minimum_margin": 15.0,
+      "payment_days": 45,
+      "exclusivity_requested": true,
+      "market_demand_score": 85.0,
+      "supply_score": 90.0,
+      "strategic_score": 80.0,
+      "commitment_score": 85.0,
+      "inventory_level": 500,
+      "monthly_sales": 100,
+      "average_age_days": 120,
+      "competitor_price": 200.0,
+      "retail_price": 220.0,
+      "reseller_price": 160.0,
+      "minimum_reseller_price": 150.0,
+      "reseller_share": 50.0,
+      "average_discount": 0.15
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.07
+        },
+        {
+          "action": "REDUCE_STOCK"
+        },
+        {
+          "action": "REDUCE_RESELLER_DEPENDENCY"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "OFFER_FULL_EXCLUSIVITY"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T18:49:29.341011",
+    "input": {
+      "supplier_price": 90.0,
+      "freight": 15.0,
+      "customs": 8.0,
+      "insurance": 4.0,
+      "local_transport": 3.0,
+      "selling_price": 160.0,
+      "minimum_price": 140.0,
+      "volume": 100,
+      "minimum_margin": 15.0,
+      "payment_days": 15,
+      "exclusivity_requested": false,
+      "market_demand_score": 60.0,
+      "supply_score": 70.0,
+      "strategic_score": 65.0,
+      "commitment_score": 60.0,
+      "inventory_level": 50,
+      "monthly_sales": 120,
+      "average_age_days": 20,
+      "competitor_price": 150.0,
+      "retail_price": 160.0,
+      "reseller_price": 140.0,
+      "minimum_reseller_price": 130.0,
+      "reseller_share": 20.0,
+      "average_discount": 0.05
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.05
+        },
+        {
+          "action": "REORDER_STOCK"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "ACCEPT"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T18:50:29.415467",
+    "input": {
+      "supplier_price": 100.0,
+      "freight": 20.0,
+      "customs": 10.0,
+      "insurance": 5.0,
+      "local_transport": 5.0,
+      "selling_price": 200.0,
+      "minimum_price": 150.0,
+      "volume": 300,
+      "minimum_margin": 15.0,
+      "payment_days": 30,
+      "exclusivity_requested": true,
+      "market_demand_score": 75.0,
+      "supply_score": 80.0,
+      "strategic_score": 70.0,
+      "commitment_score": 78.0,
+      "inventory_level": 300,
+      "monthly_sales": 80,
+      "average_age_days": 60,
+      "competitor_price": 180.0,
+      "retail_price": 200.0,
+      "reseller_price": 150.0,
+      "minimum_reseller_price": 140.0,
+      "reseller_share": 45.0,
+      "average_discount": 0.1
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.15
+        },
+        {
+          "action": "REDUCE_STOCK"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "OFFER_LIMITED_EXCLUSIVITY"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T18:50:29.463115",
+    "input": {
+      "supplier_price": 120.0,
+      "freight": 25.0,
+      "customs": 15.0,
+      "insurance": 5.0,
+      "local_transport": 5.0,
+      "selling_price": 220.0,
+      "minimum_price": 160.0,
+      "volume": 500,
+      "minimum_margin": 15.0,
+      "payment_days": 45,
+      "exclusivity_requested": true,
+      "market_demand_score": 85.0,
+      "supply_score": 90.0,
+      "strategic_score": 80.0,
+      "commitment_score": 85.0,
+      "inventory_level": 500,
+      "monthly_sales": 100,
+      "average_age_days": 120,
+      "competitor_price": 200.0,
+      "retail_price": 220.0,
+      "reseller_price": 160.0,
+      "minimum_reseller_price": 150.0,
+      "reseller_share": 50.0,
+      "average_discount": 0.15
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.07
+        },
+        {
+          "action": "REDUCE_STOCK"
+        },
+        {
+          "action": "REDUCE_RESELLER_DEPENDENCY"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "OFFER_FULL_EXCLUSIVITY"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T18:50:29.494860",
+    "input": {
+      "supplier_price": 90.0,
+      "freight": 15.0,
+      "customs": 8.0,
+      "insurance": 4.0,
+      "local_transport": 3.0,
+      "selling_price": 160.0,
+      "minimum_price": 140.0,
+      "volume": 100,
+      "minimum_margin": 15.0,
+      "payment_days": 15,
+      "exclusivity_requested": false,
+      "market_demand_score": 60.0,
+      "supply_score": 70.0,
+      "strategic_score": 65.0,
+      "commitment_score": 60.0,
+      "inventory_level": 50,
+      "monthly_sales": 120,
+      "average_age_days": 20,
+      "competitor_price": 150.0,
+      "retail_price": 160.0,
+      "reseller_price": 140.0,
+      "minimum_reseller_price": 130.0,
+      "reseller_share": 20.0,
+      "average_discount": 0.05
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.05
+        },
+        {
+          "action": "REORDER_STOCK"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "ACCEPT"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T18:51:29.540166",
+    "input": {
+      "supplier_price": 100.0,
+      "freight": 20.0,
+      "customs": 10.0,
+      "insurance": 5.0,
+      "local_transport": 5.0,
+      "selling_price": 200.0,
+      "minimum_price": 150.0,
+      "volume": 300,
+      "minimum_margin": 15.0,
+      "payment_days": 30,
+      "exclusivity_requested": true,
+      "market_demand_score": 75.0,
+      "supply_score": 80.0,
+      "strategic_score": 70.0,
+      "commitment_score": 78.0,
+      "inventory_level": 300,
+      "monthly_sales": 80,
+      "average_age_days": 60,
+      "competitor_price": 180.0,
+      "retail_price": 200.0,
+      "reseller_price": 150.0,
+      "minimum_reseller_price": 140.0,
+      "reseller_share": 45.0,
+      "average_discount": 0.1
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.15
+        },
+        {
+          "action": "REDUCE_STOCK"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "OFFER_LIMITED_EXCLUSIVITY"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T18:51:29.581506",
+    "input": {
+      "supplier_price": 120.0,
+      "freight": 25.0,
+      "customs": 15.0,
+      "insurance": 5.0,
+      "local_transport": 5.0,
+      "selling_price": 220.0,
+      "minimum_price": 160.0,
+      "volume": 500,
+      "minimum_margin": 15.0,
+      "payment_days": 45,
+      "exclusivity_requested": true,
+      "market_demand_score": 85.0,
+      "supply_score": 90.0,
+      "strategic_score": 80.0,
+      "commitment_score": 85.0,
+      "inventory_level": 500,
+      "monthly_sales": 100,
+      "average_age_days": 120,
+      "competitor_price": 200.0,
+      "retail_price": 220.0,
+      "reseller_price": 160.0,
+      "minimum_reseller_price": 150.0,
+      "reseller_share": 50.0,
+      "average_discount": 0.15
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.07
+        },
+        {
+          "action": "REDUCE_STOCK"
+        },
+        {
+          "action": "REDUCE_RESELLER_DEPENDENCY"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "OFFER_FULL_EXCLUSIVITY"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T18:51:29.619261",
+    "input": {
+      "supplier_price": 90.0,
+      "freight": 15.0,
+      "customs": 8.0,
+      "insurance": 4.0,
+      "local_transport": 3.0,
+      "selling_price": 160.0,
+      "minimum_price": 140.0,
+      "volume": 100,
+      "minimum_margin": 15.0,
+      "payment_days": 15,
+      "exclusivity_requested": false,
+      "market_demand_score": 60.0,
+      "supply_score": 70.0,
+      "strategic_score": 65.0,
+      "commitment_score": 60.0,
+      "inventory_level": 50,
+      "monthly_sales": 120,
+      "average_age_days": 20,
+      "competitor_price": 150.0,
+      "retail_price": 160.0,
+      "reseller_price": 140.0,
+      "minimum_reseller_price": 130.0,
+      "reseller_share": 20.0,
+      "average_discount": 0.05
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.05
+        },
+        {
+          "action": "REORDER_STOCK"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "ACCEPT"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T18:52:29.663357",
+    "input": {
+      "supplier_price": 100.0,
+      "freight": 20.0,
+      "customs": 10.0,
+      "insurance": 5.0,
+      "local_transport": 5.0,
+      "selling_price": 200.0,
+      "minimum_price": 150.0,
+      "volume": 300,
+      "minimum_margin": 15.0,
+      "payment_days": 30,
+      "exclusivity_requested": true,
+      "market_demand_score": 75.0,
+      "supply_score": 80.0,
+      "strategic_score": 70.0,
+      "commitment_score": 78.0,
+      "inventory_level": 300,
+      "monthly_sales": 80,
+      "average_age_days": 60,
+      "competitor_price": 180.0,
+      "retail_price": 200.0,
+      "reseller_price": 150.0,
+      "minimum_reseller_price": 140.0,
+      "reseller_share": 45.0,
+      "average_discount": 0.1
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.15
+        },
+        {
+          "action": "REDUCE_STOCK"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "OFFER_LIMITED_EXCLUSIVITY"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T18:52:29.737876",
+    "input": {
+      "supplier_price": 120.0,
+      "freight": 25.0,
+      "customs": 15.0,
+      "insurance": 5.0,
+      "local_transport": 5.0,
+      "selling_price": 220.0,
+      "minimum_price": 160.0,
+      "volume": 500,
+      "minimum_margin": 15.0,
+      "payment_days": 45,
+      "exclusivity_requested": true,
+      "market_demand_score": 85.0,
+      "supply_score": 90.0,
+      "strategic_score": 80.0,
+      "commitment_score": 85.0,
+      "inventory_level": 500,
+      "monthly_sales": 100,
+      "average_age_days": 120,
+      "competitor_price": 200.0,
+      "retail_price": 220.0,
+      "reseller_price": 160.0,
+      "minimum_reseller_price": 150.0,
+      "reseller_share": 50.0,
+      "average_discount": 0.15
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.07
+        },
+        {
+          "action": "REDUCE_STOCK"
+        },
+        {
+          "action": "REDUCE_RESELLER_DEPENDENCY"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "OFFER_FULL_EXCLUSIVITY"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T18:52:29.804514",
+    "input": {
+      "supplier_price": 90.0,
+      "freight": 15.0,
+      "customs": 8.0,
+      "insurance": 4.0,
+      "local_transport": 3.0,
+      "selling_price": 160.0,
+      "minimum_price": 140.0,
+      "volume": 100,
+      "minimum_margin": 15.0,
+      "payment_days": 15,
+      "exclusivity_requested": false,
+      "market_demand_score": 60.0,
+      "supply_score": 70.0,
+      "strategic_score": 65.0,
+      "commitment_score": 60.0,
+      "inventory_level": 50,
+      "monthly_sales": 120,
+      "average_age_days": 20,
+      "competitor_price": 150.0,
+      "retail_price": 160.0,
+      "reseller_price": 140.0,
+      "minimum_reseller_price": 130.0,
+      "reseller_share": 20.0,
+      "average_discount": 0.05
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.05
+        },
+        {
+          "action": "REORDER_STOCK"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "ACCEPT"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T18:53:29.847219",
+    "input": {
+      "supplier_price": 100.0,
+      "freight": 20.0,
+      "customs": 10.0,
+      "insurance": 5.0,
+      "local_transport": 5.0,
+      "selling_price": 200.0,
+      "minimum_price": 150.0,
+      "volume": 300,
+      "minimum_margin": 15.0,
+      "payment_days": 30,
+      "exclusivity_requested": true,
+      "market_demand_score": 75.0,
+      "supply_score": 80.0,
+      "strategic_score": 70.0,
+      "commitment_score": 78.0,
+      "inventory_level": 300,
+      "monthly_sales": 80,
+      "average_age_days": 60,
+      "competitor_price": 180.0,
+      "retail_price": 200.0,
+      "reseller_price": 150.0,
+      "minimum_reseller_price": 140.0,
+      "reseller_share": 45.0,
+      "average_discount": 0.1
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.15
+        },
+        {
+          "action": "REDUCE_STOCK"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "OFFER_LIMITED_EXCLUSIVITY"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T18:53:29.879076",
+    "input": {
+      "supplier_price": 120.0,
+      "freight": 25.0,
+      "customs": 15.0,
+      "insurance": 5.0,
+      "local_transport": 5.0,
+      "selling_price": 220.0,
+      "minimum_price": 160.0,
+      "volume": 500,
+      "minimum_margin": 15.0,
+      "payment_days": 45,
+      "exclusivity_requested": true,
+      "market_demand_score": 85.0,
+      "supply_score": 90.0,
+      "strategic_score": 80.0,
+      "commitment_score": 85.0,
+      "inventory_level": 500,
+      "monthly_sales": 100,
+      "average_age_days": 120,
+      "competitor_price": 200.0,
+      "retail_price": 220.0,
+      "reseller_price": 160.0,
+      "minimum_reseller_price": 150.0,
+      "reseller_share": 50.0,
+      "average_discount": 0.15
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.07
+        },
+        {
+          "action": "REDUCE_STOCK"
+        },
+        {
+          "action": "REDUCE_RESELLER_DEPENDENCY"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "OFFER_FULL_EXCLUSIVITY"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T18:53:29.917142",
+    "input": {
+      "supplier_price": 90.0,
+      "freight": 15.0,
+      "customs": 8.0,
+      "insurance": 4.0,
+      "local_transport": 3.0,
+      "selling_price": 160.0,
+      "minimum_price": 140.0,
+      "volume": 100,
+      "minimum_margin": 15.0,
+      "payment_days": 15,
+      "exclusivity_requested": false,
+      "market_demand_score": 60.0,
+      "supply_score": 70.0,
+      "strategic_score": 65.0,
+      "commitment_score": 60.0,
+      "inventory_level": 50,
+      "monthly_sales": 120,
+      "average_age_days": 20,
+      "competitor_price": 150.0,
+      "retail_price": 160.0,
+      "reseller_price": 140.0,
+      "minimum_reseller_price": 130.0,
+      "reseller_share": 20.0,
+      "average_discount": 0.05
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.05
+        },
+        {
+          "action": "REORDER_STOCK"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "ACCEPT"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T18:53:44.156775",
+    "input": {
+      "supplier_price": 100.0,
+      "freight": 20.0,
+      "customs": 10.0,
+      "insurance": 5.0,
+      "local_transport": 5.0,
+      "selling_price": 200.0,
+      "minimum_price": 150.0,
+      "volume": 300,
+      "minimum_margin": 15.0,
+      "payment_days": 30,
+      "exclusivity_requested": true,
+      "market_demand_score": 75.0,
+      "supply_score": 80.0,
+      "strategic_score": 70.0,
+      "commitment_score": 78.0,
+      "inventory_level": 300,
+      "monthly_sales": 80,
+      "average_age_days": 60,
+      "competitor_price": 180.0,
+      "retail_price": 200.0,
+      "reseller_price": 150.0,
+      "minimum_reseller_price": 140.0,
+      "reseller_share": 45.0,
+      "average_discount": 0.1
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.15
+        },
+        {
+          "action": "REDUCE_STOCK"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "OFFER_LIMITED_EXCLUSIVITY"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T18:53:44.162364",
+    "input": {
+      "supplier_price": 120.0,
+      "freight": 25.0,
+      "customs": 15.0,
+      "insurance": 5.0,
+      "local_transport": 5.0,
+      "selling_price": 220.0,
+      "minimum_price": 160.0,
+      "volume": 500,
+      "minimum_margin": 15.0,
+      "payment_days": 45,
+      "exclusivity_requested": true,
+      "market_demand_score": 85.0,
+      "supply_score": 90.0,
+      "strategic_score": 80.0,
+      "commitment_score": 85.0,
+      "inventory_level": 500,
+      "monthly_sales": 100,
+      "average_age_days": 120,
+      "competitor_price": 200.0,
+      "retail_price": 220.0,
+      "reseller_price": 160.0,
+      "minimum_reseller_price": 150.0,
+      "reseller_share": 50.0,
+      "average_discount": 0.15
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.07
+        },
+        {
+          "action": "REDUCE_STOCK"
+        },
+        {
+          "action": "REDUCE_RESELLER_DEPENDENCY"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "OFFER_FULL_EXCLUSIVITY"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T18:53:44.208642",
+    "input": {
+      "supplier_price": 90.0,
+      "freight": 15.0,
+      "customs": 8.0,
+      "insurance": 4.0,
+      "local_transport": 3.0,
+      "selling_price": 160.0,
+      "minimum_price": 140.0,
+      "volume": 100,
+      "minimum_margin": 15.0,
+      "payment_days": 15,
+      "exclusivity_requested": false,
+      "market_demand_score": 60.0,
+      "supply_score": 70.0,
+      "strategic_score": 65.0,
+      "commitment_score": 60.0,
+      "inventory_level": 50,
+      "monthly_sales": 120,
+      "average_age_days": 20,
+      "competitor_price": 150.0,
+      "retail_price": 160.0,
+      "reseller_price": 140.0,
+      "minimum_reseller_price": 130.0,
+      "reseller_share": 20.0,
+      "average_discount": 0.05
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.05
+        },
+        {
+          "action": "REORDER_STOCK"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "ACCEPT"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T18:54:44.254750",
+    "input": {
+      "supplier_price": 100.0,
+      "freight": 20.0,
+      "customs": 10.0,
+      "insurance": 5.0,
+      "local_transport": 5.0,
+      "selling_price": 200.0,
+      "minimum_price": 150.0,
+      "volume": 300,
+      "minimum_margin": 15.0,
+      "payment_days": 30,
+      "exclusivity_requested": true,
+      "market_demand_score": 75.0,
+      "supply_score": 80.0,
+      "strategic_score": 70.0,
+      "commitment_score": 78.0,
+      "inventory_level": 300,
+      "monthly_sales": 80,
+      "average_age_days": 60,
+      "competitor_price": 180.0,
+      "retail_price": 200.0,
+      "reseller_price": 150.0,
+      "minimum_reseller_price": 140.0,
+      "reseller_share": 45.0,
+      "average_discount": 0.1
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.15
+        },
+        {
+          "action": "REDUCE_STOCK"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "OFFER_LIMITED_EXCLUSIVITY"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T18:54:44.302470",
+    "input": {
+      "supplier_price": 120.0,
+      "freight": 25.0,
+      "customs": 15.0,
+      "insurance": 5.0,
+      "local_transport": 5.0,
+      "selling_price": 220.0,
+      "minimum_price": 160.0,
+      "volume": 500,
+      "minimum_margin": 15.0,
+      "payment_days": 45,
+      "exclusivity_requested": true,
+      "market_demand_score": 85.0,
+      "supply_score": 90.0,
+      "strategic_score": 80.0,
+      "commitment_score": 85.0,
+      "inventory_level": 500,
+      "monthly_sales": 100,
+      "average_age_days": 120,
+      "competitor_price": 200.0,
+      "retail_price": 220.0,
+      "reseller_price": 160.0,
+      "minimum_reseller_price": 150.0,
+      "reseller_share": 50.0,
+      "average_discount": 0.15
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.07
+        },
+        {
+          "action": "REDUCE_STOCK"
+        },
+        {
+          "action": "REDUCE_RESELLER_DEPENDENCY"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "OFFER_FULL_EXCLUSIVITY"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T18:54:44.335574",
+    "input": {
+      "supplier_price": 90.0,
+      "freight": 15.0,
+      "customs": 8.0,
+      "insurance": 4.0,
+      "local_transport": 3.0,
+      "selling_price": 160.0,
+      "minimum_price": 140.0,
+      "volume": 100,
+      "minimum_margin": 15.0,
+      "payment_days": 15,
+      "exclusivity_requested": false,
+      "market_demand_score": 60.0,
+      "supply_score": 70.0,
+      "strategic_score": 65.0,
+      "commitment_score": 60.0,
+      "inventory_level": 50,
+      "monthly_sales": 120,
+      "average_age_days": 20,
+      "competitor_price": 150.0,
+      "retail_price": 160.0,
+      "reseller_price": 140.0,
+      "minimum_reseller_price": 130.0,
+      "reseller_share": 20.0,
+      "average_discount": 0.05
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.05
+        },
+        {
+          "action": "REORDER_STOCK"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "ACCEPT"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T18:55:44.360674",
+    "input": {
+      "supplier_price": 100.0,
+      "freight": 20.0,
+      "customs": 10.0,
+      "insurance": 5.0,
+      "local_transport": 5.0,
+      "selling_price": 200.0,
+      "minimum_price": 150.0,
+      "volume": 300,
+      "minimum_margin": 15.0,
+      "payment_days": 30,
+      "exclusivity_requested": true,
+      "market_demand_score": 75.0,
+      "supply_score": 80.0,
+      "strategic_score": 70.0,
+      "commitment_score": 78.0,
+      "inventory_level": 300,
+      "monthly_sales": 80,
+      "average_age_days": 60,
+      "competitor_price": 180.0,
+      "retail_price": 200.0,
+      "reseller_price": 150.0,
+      "minimum_reseller_price": 140.0,
+      "reseller_share": 45.0,
+      "average_discount": 0.1
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.15
+        },
+        {
+          "action": "REDUCE_STOCK"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "OFFER_LIMITED_EXCLUSIVITY"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T18:55:44.415159",
+    "input": {
+      "supplier_price": 120.0,
+      "freight": 25.0,
+      "customs": 15.0,
+      "insurance": 5.0,
+      "local_transport": 5.0,
+      "selling_price": 220.0,
+      "minimum_price": 160.0,
+      "volume": 500,
+      "minimum_margin": 15.0,
+      "payment_days": 45,
+      "exclusivity_requested": true,
+      "market_demand_score": 85.0,
+      "supply_score": 90.0,
+      "strategic_score": 80.0,
+      "commitment_score": 85.0,
+      "inventory_level": 500,
+      "monthly_sales": 100,
+      "average_age_days": 120,
+      "competitor_price": 200.0,
+      "retail_price": 220.0,
+      "reseller_price": 160.0,
+      "minimum_reseller_price": 150.0,
+      "reseller_share": 50.0,
+      "average_discount": 0.15
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.07
+        },
+        {
+          "action": "REDUCE_STOCK"
+        },
+        {
+          "action": "REDUCE_RESELLER_DEPENDENCY"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "OFFER_FULL_EXCLUSIVITY"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T18:55:44.462767",
+    "input": {
+      "supplier_price": 90.0,
+      "freight": 15.0,
+      "customs": 8.0,
+      "insurance": 4.0,
+      "local_transport": 3.0,
+      "selling_price": 160.0,
+      "minimum_price": 140.0,
+      "volume": 100,
+      "minimum_margin": 15.0,
+      "payment_days": 15,
+      "exclusivity_requested": false,
+      "market_demand_score": 60.0,
+      "supply_score": 70.0,
+      "strategic_score": 65.0,
+      "commitment_score": 60.0,
+      "inventory_level": 50,
+      "monthly_sales": 120,
+      "average_age_days": 20,
+      "competitor_price": 150.0,
+      "retail_price": 160.0,
+      "reseller_price": 140.0,
+      "minimum_reseller_price": 130.0,
+      "reseller_share": 20.0,
+      "average_discount": 0.05
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.05
+        },
+        {
+          "action": "REORDER_STOCK"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "ACCEPT"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T18:56:44.500011",
+    "input": {
+      "supplier_price": 100.0,
+      "freight": 20.0,
+      "customs": 10.0,
+      "insurance": 5.0,
+      "local_transport": 5.0,
+      "selling_price": 200.0,
+      "minimum_price": 150.0,
+      "volume": 300,
+      "minimum_margin": 15.0,
+      "payment_days": 30,
+      "exclusivity_requested": true,
+      "market_demand_score": 75.0,
+      "supply_score": 80.0,
+      "strategic_score": 70.0,
+      "commitment_score": 78.0,
+      "inventory_level": 300,
+      "monthly_sales": 80,
+      "average_age_days": 60,
+      "competitor_price": 180.0,
+      "retail_price": 200.0,
+      "reseller_price": 150.0,
+      "minimum_reseller_price": 140.0,
+      "reseller_share": 45.0,
+      "average_discount": 0.1
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.15
+        },
+        {
+          "action": "REDUCE_STOCK"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "OFFER_LIMITED_EXCLUSIVITY"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T18:56:44.570130",
+    "input": {
+      "supplier_price": 120.0,
+      "freight": 25.0,
+      "customs": 15.0,
+      "insurance": 5.0,
+      "local_transport": 5.0,
+      "selling_price": 220.0,
+      "minimum_price": 160.0,
+      "volume": 500,
+      "minimum_margin": 15.0,
+      "payment_days": 45,
+      "exclusivity_requested": true,
+      "market_demand_score": 85.0,
+      "supply_score": 90.0,
+      "strategic_score": 80.0,
+      "commitment_score": 85.0,
+      "inventory_level": 500,
+      "monthly_sales": 100,
+      "average_age_days": 120,
+      "competitor_price": 200.0,
+      "retail_price": 220.0,
+      "reseller_price": 160.0,
+      "minimum_reseller_price": 150.0,
+      "reseller_share": 50.0,
+      "average_discount": 0.15
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.07
+        },
+        {
+          "action": "REDUCE_STOCK"
+        },
+        {
+          "action": "REDUCE_RESELLER_DEPENDENCY"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "OFFER_FULL_EXCLUSIVITY"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T18:56:44.655747",
+    "input": {
+      "supplier_price": 90.0,
+      "freight": 15.0,
+      "customs": 8.0,
+      "insurance": 4.0,
+      "local_transport": 3.0,
+      "selling_price": 160.0,
+      "minimum_price": 140.0,
+      "volume": 100,
+      "minimum_margin": 15.0,
+      "payment_days": 15,
+      "exclusivity_requested": false,
+      "market_demand_score": 60.0,
+      "supply_score": 70.0,
+      "strategic_score": 65.0,
+      "commitment_score": 60.0,
+      "inventory_level": 50,
+      "monthly_sales": 120,
+      "average_age_days": 20,
+      "competitor_price": 150.0,
+      "retail_price": 160.0,
+      "reseller_price": 140.0,
+      "minimum_reseller_price": 130.0,
+      "reseller_share": 20.0,
+      "average_discount": 0.05
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.05
+        },
+        {
+          "action": "REORDER_STOCK"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "ACCEPT"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T18:57:44.725569",
+    "input": {
+      "supplier_price": 100.0,
+      "freight": 20.0,
+      "customs": 10.0,
+      "insurance": 5.0,
+      "local_transport": 5.0,
+      "selling_price": 200.0,
+      "minimum_price": 150.0,
+      "volume": 300,
+      "minimum_margin": 15.0,
+      "payment_days": 30,
+      "exclusivity_requested": true,
+      "market_demand_score": 75.0,
+      "supply_score": 80.0,
+      "strategic_score": 70.0,
+      "commitment_score": 78.0,
+      "inventory_level": 300,
+      "monthly_sales": 80,
+      "average_age_days": 60,
+      "competitor_price": 180.0,
+      "retail_price": 200.0,
+      "reseller_price": 150.0,
+      "minimum_reseller_price": 140.0,
+      "reseller_share": 45.0,
+      "average_discount": 0.1
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.15
+        },
+        {
+          "action": "REDUCE_STOCK"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "OFFER_LIMITED_EXCLUSIVITY"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T18:57:44.866474",
+    "input": {
+      "supplier_price": 120.0,
+      "freight": 25.0,
+      "customs": 15.0,
+      "insurance": 5.0,
+      "local_transport": 5.0,
+      "selling_price": 220.0,
+      "minimum_price": 160.0,
+      "volume": 500,
+      "minimum_margin": 15.0,
+      "payment_days": 45,
+      "exclusivity_requested": true,
+      "market_demand_score": 85.0,
+      "supply_score": 90.0,
+      "strategic_score": 80.0,
+      "commitment_score": 85.0,
+      "inventory_level": 500,
+      "monthly_sales": 100,
+      "average_age_days": 120,
+      "competitor_price": 200.0,
+      "retail_price": 220.0,
+      "reseller_price": 160.0,
+      "minimum_reseller_price": 150.0,
+      "reseller_share": 50.0,
+      "average_discount": 0.15
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.07
+        },
+        {
+          "action": "REDUCE_STOCK"
+        },
+        {
+          "action": "REDUCE_RESELLER_DEPENDENCY"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "OFFER_FULL_EXCLUSIVITY"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T18:57:44.932147",
+    "input": {
+      "supplier_price": 90.0,
+      "freight": 15.0,
+      "customs": 8.0,
+      "insurance": 4.0,
+      "local_transport": 3.0,
+      "selling_price": 160.0,
+      "minimum_price": 140.0,
+      "volume": 100,
+      "minimum_margin": 15.0,
+      "payment_days": 15,
+      "exclusivity_requested": false,
+      "market_demand_score": 60.0,
+      "supply_score": 70.0,
+      "strategic_score": 65.0,
+      "commitment_score": 60.0,
+      "inventory_level": 50,
+      "monthly_sales": 120,
+      "average_age_days": 20,
+      "competitor_price": 150.0,
+      "retail_price": 160.0,
+      "reseller_price": 140.0,
+      "minimum_reseller_price": 130.0,
+      "reseller_share": 20.0,
+      "average_discount": 0.05
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.05
+        },
+        {
+          "action": "REORDER_STOCK"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "ACCEPT"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T18:58:25.484202",
+    "input": {
+      "supplier_price": 100.0,
+      "freight": 20.0,
+      "customs": 10.0,
+      "insurance": 5.0,
+      "local_transport": 5.0,
+      "selling_price": 200.0,
+      "minimum_price": 150.0,
+      "volume": 300,
+      "minimum_margin": 15.0,
+      "payment_days": 30,
+      "exclusivity_requested": true,
+      "market_demand_score": 70.0,
+      "supply_score": 70.0,
+      "strategic_score": 70.0,
+      "commitment_score": 70.0,
+      "inventory_level": 300,
+      "monthly_sales": 50,
+      "average_age_days": 60,
+      "competitor_price": 180.0,
+      "retail_price": 200.0,
+      "reseller_price": 150.0,
+      "minimum_reseller_price": 140.0,
+      "reseller_share": 40.0,
+      "average_discount": 0.1
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.15
+        },
+        {
+          "action": "REDUCE_STOCK"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "OFFER_LIMITED_EXCLUSIVITY"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T18:58:25.490598",
+    "input": {
+      "supplier_price": 120.0,
+      "freight": 20.0,
+      "customs": 10.0,
+      "insurance": 5.0,
+      "local_transport": 5.0,
+      "selling_price": 220.0,
+      "minimum_price": 150.0,
+      "volume": 200,
+      "minimum_margin": 15.0,
+      "payment_days": 30,
+      "exclusivity_requested": true,
+      "market_demand_score": 80.0,
+      "supply_score": 80.0,
+      "strategic_score": 75.0,
+      "commitment_score": 75.0,
+      "inventory_level": 500,
+      "monthly_sales": 30,
+      "average_age_days": 120,
+      "competitor_price": 210.0,
+      "retail_price": 220.0,
+      "reseller_price": 160.0,
+      "minimum_reseller_price": 150.0,
+      "reseller_share": 50.0,
+      "average_discount": 0.15
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.15
+        },
+        {
+          "action": "REDUCE_STOCK"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "OFFER_FULL_EXCLUSIVITY"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T18:58:25.531057",
+    "input": {
+      "supplier_price": 80.0,
+      "freight": 10.0,
+      "customs": 5.0,
+      "insurance": 3.0,
+      "local_transport": 2.0,
+      "selling_price": 150.0,
+      "minimum_price": 120.0,
+      "volume": 100,
+      "minimum_margin": 15.0,
+      "payment_days": 15,
+      "exclusivity_requested": false,
+      "market_demand_score": 60.0,
+      "supply_score": 60.0,
+      "strategic_score": 60.0,
+      "commitment_score": 60.0,
+      "inventory_level": 20,
+      "monthly_sales": 100,
+      "average_age_days": 10,
+      "competitor_price": 140.0,
+      "retail_price": 150.0,
+      "reseller_price": 130.0,
+      "minimum_reseller_price": 120.0,
+      "reseller_share": 20.0,
+      "average_discount": 0.05
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.05
+        },
+        {
+          "action": "REORDER_STOCK"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "ACCEPT"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T18:59:25.569489",
+    "input": {
+      "supplier_price": 100.0,
+      "freight": 20.0,
+      "customs": 10.0,
+      "insurance": 5.0,
+      "local_transport": 5.0,
+      "selling_price": 200.0,
+      "minimum_price": 150.0,
+      "volume": 300,
+      "minimum_margin": 15.0,
+      "payment_days": 30,
+      "exclusivity_requested": true,
+      "market_demand_score": 70.0,
+      "supply_score": 70.0,
+      "strategic_score": 70.0,
+      "commitment_score": 70.0,
+      "inventory_level": 300,
+      "monthly_sales": 50,
+      "average_age_days": 60,
+      "competitor_price": 180.0,
+      "retail_price": 200.0,
+      "reseller_price": 150.0,
+      "minimum_reseller_price": 140.0,
+      "reseller_share": 40.0,
+      "average_discount": 0.1
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.15
+        },
+        {
+          "action": "REDUCE_STOCK"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "OFFER_LIMITED_EXCLUSIVITY"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T18:59:25.623572",
+    "input": {
+      "supplier_price": 120.0,
+      "freight": 20.0,
+      "customs": 10.0,
+      "insurance": 5.0,
+      "local_transport": 5.0,
+      "selling_price": 220.0,
+      "minimum_price": 150.0,
+      "volume": 200,
+      "minimum_margin": 15.0,
+      "payment_days": 30,
+      "exclusivity_requested": true,
+      "market_demand_score": 80.0,
+      "supply_score": 80.0,
+      "strategic_score": 75.0,
+      "commitment_score": 75.0,
+      "inventory_level": 500,
+      "monthly_sales": 30,
+      "average_age_days": 120,
+      "competitor_price": 210.0,
+      "retail_price": 220.0,
+      "reseller_price": 160.0,
+      "minimum_reseller_price": 150.0,
+      "reseller_share": 50.0,
+      "average_discount": 0.15
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.15
+        },
+        {
+          "action": "REDUCE_STOCK"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "OFFER_FULL_EXCLUSIVITY"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T18:59:25.664612",
+    "input": {
+      "supplier_price": 80.0,
+      "freight": 10.0,
+      "customs": 5.0,
+      "insurance": 3.0,
+      "local_transport": 2.0,
+      "selling_price": 150.0,
+      "minimum_price": 120.0,
+      "volume": 100,
+      "minimum_margin": 15.0,
+      "payment_days": 15,
+      "exclusivity_requested": false,
+      "market_demand_score": 60.0,
+      "supply_score": 60.0,
+      "strategic_score": 60.0,
+      "commitment_score": 60.0,
+      "inventory_level": 20,
+      "monthly_sales": 100,
+      "average_age_days": 10,
+      "competitor_price": 140.0,
+      "retail_price": 150.0,
+      "reseller_price": 130.0,
+      "minimum_reseller_price": 120.0,
+      "reseller_share": 20.0,
+      "average_discount": 0.05
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.05
+        },
+        {
+          "action": "REORDER_STOCK"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "ACCEPT"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T19:00:25.717537",
+    "input": {
+      "supplier_price": 100.0,
+      "freight": 20.0,
+      "customs": 10.0,
+      "insurance": 5.0,
+      "local_transport": 5.0,
+      "selling_price": 200.0,
+      "minimum_price": 150.0,
+      "volume": 300,
+      "minimum_margin": 15.0,
+      "payment_days": 30,
+      "exclusivity_requested": true,
+      "market_demand_score": 70.0,
+      "supply_score": 70.0,
+      "strategic_score": 70.0,
+      "commitment_score": 70.0,
+      "inventory_level": 300,
+      "monthly_sales": 50,
+      "average_age_days": 60,
+      "competitor_price": 180.0,
+      "retail_price": 200.0,
+      "reseller_price": 150.0,
+      "minimum_reseller_price": 140.0,
+      "reseller_share": 40.0,
+      "average_discount": 0.1
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.15
+        },
+        {
+          "action": "REDUCE_STOCK"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "OFFER_LIMITED_EXCLUSIVITY"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T19:00:25.838196",
+    "input": {
+      "supplier_price": 120.0,
+      "freight": 20.0,
+      "customs": 10.0,
+      "insurance": 5.0,
+      "local_transport": 5.0,
+      "selling_price": 220.0,
+      "minimum_price": 150.0,
+      "volume": 200,
+      "minimum_margin": 15.0,
+      "payment_days": 30,
+      "exclusivity_requested": true,
+      "market_demand_score": 80.0,
+      "supply_score": 80.0,
+      "strategic_score": 75.0,
+      "commitment_score": 75.0,
+      "inventory_level": 500,
+      "monthly_sales": 30,
+      "average_age_days": 120,
+      "competitor_price": 210.0,
+      "retail_price": 220.0,
+      "reseller_price": 160.0,
+      "minimum_reseller_price": 150.0,
+      "reseller_share": 50.0,
+      "average_discount": 0.15
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.15
+        },
+        {
+          "action": "REDUCE_STOCK"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "OFFER_FULL_EXCLUSIVITY"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T19:00:25.896531",
+    "input": {
+      "supplier_price": 80.0,
+      "freight": 10.0,
+      "customs": 5.0,
+      "insurance": 3.0,
+      "local_transport": 2.0,
+      "selling_price": 150.0,
+      "minimum_price": 120.0,
+      "volume": 100,
+      "minimum_margin": 15.0,
+      "payment_days": 15,
+      "exclusivity_requested": false,
+      "market_demand_score": 60.0,
+      "supply_score": 60.0,
+      "strategic_score": 60.0,
+      "commitment_score": 60.0,
+      "inventory_level": 20,
+      "monthly_sales": 100,
+      "average_age_days": 10,
+      "competitor_price": 140.0,
+      "retail_price": 150.0,
+      "reseller_price": 130.0,
+      "minimum_reseller_price": 120.0,
+      "reseller_share": 20.0,
+      "average_discount": 0.05
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.05
+        },
+        {
+          "action": "REORDER_STOCK"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "ACCEPT"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T19:01:25.932937",
+    "input": {
+      "supplier_price": 100.0,
+      "freight": 20.0,
+      "customs": 10.0,
+      "insurance": 5.0,
+      "local_transport": 5.0,
+      "selling_price": 200.0,
+      "minimum_price": 150.0,
+      "volume": 300,
+      "minimum_margin": 15.0,
+      "payment_days": 30,
+      "exclusivity_requested": true,
+      "market_demand_score": 70.0,
+      "supply_score": 70.0,
+      "strategic_score": 70.0,
+      "commitment_score": 70.0,
+      "inventory_level": 300,
+      "monthly_sales": 50,
+      "average_age_days": 60,
+      "competitor_price": 180.0,
+      "retail_price": 200.0,
+      "reseller_price": 150.0,
+      "minimum_reseller_price": 140.0,
+      "reseller_share": 40.0,
+      "average_discount": 0.1
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.15
+        },
+        {
+          "action": "REDUCE_STOCK"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "OFFER_LIMITED_EXCLUSIVITY"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T19:01:25.974514",
+    "input": {
+      "supplier_price": 120.0,
+      "freight": 20.0,
+      "customs": 10.0,
+      "insurance": 5.0,
+      "local_transport": 5.0,
+      "selling_price": 220.0,
+      "minimum_price": 150.0,
+      "volume": 200,
+      "minimum_margin": 15.0,
+      "payment_days": 30,
+      "exclusivity_requested": true,
+      "market_demand_score": 80.0,
+      "supply_score": 80.0,
+      "strategic_score": 75.0,
+      "commitment_score": 75.0,
+      "inventory_level": 500,
+      "monthly_sales": 30,
+      "average_age_days": 120,
+      "competitor_price": 210.0,
+      "retail_price": 220.0,
+      "reseller_price": 160.0,
+      "minimum_reseller_price": 150.0,
+      "reseller_share": 50.0,
+      "average_discount": 0.15
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.15
+        },
+        {
+          "action": "REDUCE_STOCK"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "OFFER_FULL_EXCLUSIVITY"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T19:01:26.004358",
+    "input": {
+      "supplier_price": 80.0,
+      "freight": 10.0,
+      "customs": 5.0,
+      "insurance": 3.0,
+      "local_transport": 2.0,
+      "selling_price": 150.0,
+      "minimum_price": 120.0,
+      "volume": 100,
+      "minimum_margin": 15.0,
+      "payment_days": 15,
+      "exclusivity_requested": false,
+      "market_demand_score": 60.0,
+      "supply_score": 60.0,
+      "strategic_score": 60.0,
+      "commitment_score": 60.0,
+      "inventory_level": 20,
+      "monthly_sales": 100,
+      "average_age_days": 10,
+      "competitor_price": 140.0,
+      "retail_price": 150.0,
+      "reseller_price": 130.0,
+      "minimum_reseller_price": 120.0,
+      "reseller_share": 20.0,
+      "average_discount": 0.05
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.05
+        },
+        {
+          "action": "REORDER_STOCK"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "ACCEPT"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T19:10:35.952818",
+    "input": {
+      "supplier_price": 100.0,
+      "freight": 20.0,
+      "customs": 10.0,
+      "insurance": 5.0,
+      "local_transport": 5.0,
+      "selling_price": 200.0,
+      "minimum_price": 150.0,
+      "volume": 300,
+      "minimum_margin": 15.0,
+      "payment_days": 30,
+      "exclusivity_requested": true,
+      "market_demand_score": 70.0,
+      "supply_score": 70.0,
+      "strategic_score": 70.0,
+      "commitment_score": 70.0,
+      "inventory_level": 300,
+      "monthly_sales": 50,
+      "average_age_days": 60,
+      "competitor_price": 180.0,
+      "retail_price": 200.0,
+      "reseller_price": 150.0,
+      "minimum_reseller_price": 140.0,
+      "reseller_share": 40.0,
+      "average_discount": 0.1
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.15
+        },
+        {
+          "action": "REDUCE_STOCK"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "OFFER_LIMITED_EXCLUSIVITY"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T19:10:35.972703",
+    "input": {
+      "supplier_price": 120.0,
+      "freight": 20.0,
+      "customs": 10.0,
+      "insurance": 5.0,
+      "local_transport": 5.0,
+      "selling_price": 220.0,
+      "minimum_price": 150.0,
+      "volume": 200,
+      "minimum_margin": 15.0,
+      "payment_days": 30,
+      "exclusivity_requested": true,
+      "market_demand_score": 80.0,
+      "supply_score": 80.0,
+      "strategic_score": 75.0,
+      "commitment_score": 75.0,
+      "inventory_level": 500,
+      "monthly_sales": 30,
+      "average_age_days": 120,
+      "competitor_price": 210.0,
+      "retail_price": 220.0,
+      "reseller_price": 160.0,
+      "minimum_reseller_price": 150.0,
+      "reseller_share": 50.0,
+      "average_discount": 0.15
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.15
+        },
+        {
+          "action": "REDUCE_STOCK"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "OFFER_FULL_EXCLUSIVITY"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T19:10:36.020730",
+    "input": {
+      "supplier_price": 80.0,
+      "freight": 10.0,
+      "customs": 5.0,
+      "insurance": 3.0,
+      "local_transport": 2.0,
+      "selling_price": 150.0,
+      "minimum_price": 120.0,
+      "volume": 100,
+      "minimum_margin": 15.0,
+      "payment_days": 15,
+      "exclusivity_requested": false,
+      "market_demand_score": 60.0,
+      "supply_score": 60.0,
+      "strategic_score": 60.0,
+      "commitment_score": 60.0,
+      "inventory_level": 20,
+      "monthly_sales": 100,
+      "average_age_days": 10,
+      "competitor_price": 140.0,
+      "retail_price": 150.0,
+      "reseller_price": 130.0,
+      "minimum_reseller_price": 120.0,
+      "reseller_share": 20.0,
+      "average_discount": 0.05
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.05
+        },
+        {
+          "action": "REORDER_STOCK"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "ACCEPT"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T19:38:42.117825",
+    "input": {
+      "supplier_price": 100.0,
+      "freight": 20.0,
+      "customs": 10.0,
+      "insurance": 5.0,
+      "local_transport": 5.0,
+      "selling_price": 200.0,
+      "minimum_price": 150.0,
+      "volume": 300,
+      "minimum_margin": 15.0,
+      "payment_days": 30,
+      "exclusivity_requested": true,
+      "market_demand_score": 70.0,
+      "supply_score": 70.0,
+      "strategic_score": 70.0,
+      "commitment_score": 70.0,
+      "inventory_level": 300,
+      "monthly_sales": 50,
+      "average_age_days": 60,
+      "competitor_price": 180.0,
+      "retail_price": 200.0,
+      "reseller_price": 150.0,
+      "minimum_reseller_price": 140.0,
+      "reseller_share": 40.0,
+      "average_discount": 0.1
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.15
+        },
+        {
+          "action": "REDUCE_STOCK"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "OFFER_LIMITED_EXCLUSIVITY"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T19:38:42.126201",
+    "input": {
+      "supplier_price": 120.0,
+      "freight": 20.0,
+      "customs": 10.0,
+      "insurance": 5.0,
+      "local_transport": 5.0,
+      "selling_price": 220.0,
+      "minimum_price": 150.0,
+      "volume": 200,
+      "minimum_margin": 15.0,
+      "payment_days": 30,
+      "exclusivity_requested": true,
+      "market_demand_score": 80.0,
+      "supply_score": 80.0,
+      "strategic_score": 75.0,
+      "commitment_score": 75.0,
+      "inventory_level": 500,
+      "monthly_sales": 30,
+      "average_age_days": 120,
+      "competitor_price": 210.0,
+      "retail_price": 220.0,
+      "reseller_price": 160.0,
+      "minimum_reseller_price": 150.0,
+      "reseller_share": 50.0,
+      "average_discount": 0.15
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.15
+        },
+        {
+          "action": "REDUCE_STOCK"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "OFFER_FULL_EXCLUSIVITY"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-18T19:38:42.171401",
+    "input": {
+      "supplier_price": 80.0,
+      "freight": 10.0,
+      "customs": 5.0,
+      "insurance": 3.0,
+      "local_transport": 2.0,
+      "selling_price": 150.0,
+      "minimum_price": 120.0,
+      "volume": 100,
+      "minimum_margin": 15.0,
+      "payment_days": 15,
+      "exclusivity_requested": false,
+      "market_demand_score": 60.0,
+      "supply_score": 60.0,
+      "strategic_score": 60.0,
+      "commitment_score": 60.0,
+      "inventory_level": 20,
+      "monthly_sales": 100,
+      "average_age_days": 10,
+      "competitor_price": 140.0,
+      "retail_price": 150.0,
+      "reseller_price": 130.0,
+      "minimum_reseller_price": 120.0,
+      "reseller_share": 20.0,
+      "average_discount": 0.05
+    },
+    "output": {
+      "execution_plan": [
+        {
+          "action": "APPLY_PROMOTION",
+          "discount": 0.05
+        },
+        {
+          "action": "REORDER_STOCK"
+        },
+        {
+          "action": "STRATEGIC_DECISION",
+          "value": "ACCEPT"
+        }
+      ]
+    }
+  }
+]
