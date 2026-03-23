@@ -1,5 +1,0 @@
-sku,supplier_price,freight,customs,insurance,local_transport,selling_price,minimum_price,volume,minimum_margin,payment_days,exclusivity_requested,market_demand_score,supply_score,strategic_score,commitment_score,inventory_level,monthly_sales,average_age_days,competitor_price,retail_price,reseller_price,minimum_reseller_price,reseller_share,average_discount
-
-TEST1,100,20,10,5,5,200,150,300,15,30,True,70,70,70,70,300,50,60,180,200,150,140,40,0.1
-TEST2,120,20,10,5,5,220,150,200,15,30,True,80,80,75,75,500,30,120,210,220,160,150,50,0.15
-TEST3,80,10,5,3,2,150,120,100,15,15,False,60,60,60,60,20,100,10,140,150,130,120,20,0.05

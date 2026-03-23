@@ -1,4 +1,0 @@
-product_id,current_price,optimal_price,sales_velocity,stock_level,min_margin_price,channel,reseller_price
-SKU-001,200,240,0.2,150,170,retail,190
-SKU-002,150,180,0.8,20,120,retail,140
-SKU-003,300,330,0.5,80,250,retail,280
